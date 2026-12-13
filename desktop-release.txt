@@ -1,0 +1,2 @@
+TravelBook Windows x64 v1.0.0
+https://github.com/LuchykTaras/TravelBook/releases/latest/download/TravelBook_FINAL.zip
